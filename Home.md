@@ -1,5 +1,7 @@
 Temporary list of Erlang projects:
 
+  - https://github.com/hypernumbers/LuvvieScript
+  - https://github.com/jlouis/dht
   - https://github.com/0xAX/erlang-bookmarks/wiki/Erlang-bookmarks
   - https://github.com/0xYUANTI/stdlib2
   - https://github.com/5HT/avz
